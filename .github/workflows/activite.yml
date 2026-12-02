@@ -1,0 +1,26 @@
+# Met à jour le graphique d'activité du README chaque lundi, ou à la demande (onglet Actions).
+name: Graphique d'activité
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  activite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/activite.mjs
+      - name: Enregistrer si le graphique a changé
+        run: |
+          git add assets/activite-dark.svg assets/activite-light.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Mettre à jour le graphique d'activité"
+          git push
