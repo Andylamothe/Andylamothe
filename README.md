@@ -31,7 +31,7 @@ Python, TypeScript, Node.js, MongoDB et React. Le code est réparti entre [la bo
 ## Autres projets
 
 - **[Artify](https://github.com/Andylamothe/Artify)** : découvrir des œuvres d'art en réalité augmentée, dans le navigateur. Hackathon HackTheSummit, en équipe. <sub>Next.js, MindAR</sub>
-- **[GreenHand](https://github.com/Andylamothe/GreenHand_frontend)** : application mobile pour gérer ses cultures : météo, analyse de plantes et inventaire. En équipe, j'ai fait le design et le chatbot. <sub>React Native, Expo</sub>
+- **[GreenHand](https://github.com/Andylamothe/GreenHand_frontend)** : application mobile pour gérer ses cultures : météo, inventaire et assistant IA. En équipe, j'ai fait le design et le chatbot. <sub>React Native, Expo</sub>
 - **[Filmare](https://github.com/Andylamothe/Filmare-v1.0)** : plateforme où les vidéastes indépendants publient leurs films. <sub>Spring Boot, React</sub>
 - **[Light Souls](https://github.com/Andylamothe/Light_Souls)** : jeu 3D low poly de style souls. <sub>Unity, C#</sub>
 - **[Beast's Hunter](https://github.com/Andylamothe/Beast-s-Hunter)** : jeu de plateforme 2D en pixel art, mon premier avec Unity. <sub>Unity, C#</sub>
