@@ -12,7 +12,7 @@
 
 ## À propos
 
-Je suis **Andy**, développeur et fondateur de **Lamotech-CA**, au Canada. J'aime concevoir des solutions utiles en combinant développement logiciel, applications web, robotique et systèmes connectés, de l'idée au prototype.
+Je suis **Andy**, développeur et fondateur de **Lamotech.ca**, au Canada. J'aime concevoir des solutions utiles en combinant développement logiciel, applications web, robotique et systèmes connectés, de l'idée au prototype.
 
 - J'explore des projets à la croisée du **logiciel**, de l'**IoT** et de l'**automatisation**.
 - J'ai travaillé sur des applications web et mobiles, des API, des logiciels desktop, des jeux et des projets Raspberry Pi.
